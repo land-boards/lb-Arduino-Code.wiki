@@ -3,3 +3,5 @@ Welcome to the Dougs-Arduino-Stuff wiki!
 Check out [http://land-boards.com/blwiki/index.php?title=Arduino_Code our Land Boards, LLC wiki.]
 
 We [https://www.tindie.com/products/land_boards/ sell on Tindie].
+
+<img src="File:http://land-boards.com/blwiki/images/e/eb/Tindie-larges-v2.png"</img>
