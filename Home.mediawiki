@@ -2,4 +2,4 @@ Welcome to the Dougs-Arduino-Stuff wiki!
 
 Check out [http://land-boards.com/blwiki/index.php?title=Arduino_Code our land-boards.com wiki.]
 
-We sell [https://www.tindie.com/products/land_boards/ on Tindie].
+We [sell https://www.tindie.com/products/land_boards/ on Tindie].
