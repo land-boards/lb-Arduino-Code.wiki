@@ -4,4 +4,4 @@ Check out [http://land-boards.com/blwiki/index.php?title=Arduino_Code our Land B
 
 We [https://www.tindie.com/stores/land_boards/ sell on Tindie].
 
-<img src="File:http://land-boards.com/blwiki/images/e/eb/Tindie-larges-v2.png"></img>
+<img src="http://land-boards.com/blwiki/images/e/eb/Tindie-larges-v2.png" alt="Tindie Logo"></img>
