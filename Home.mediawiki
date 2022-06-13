@@ -1,4 +1,4 @@
-Welcome to the Dougs-Arduino-Stuff wiki!
+Welcome to the Land Boards Arduino Code Wiki!
 
 Check out [http://land-boards.com/blwiki/index.php?title=Arduino_Code our Land Boards, LLC wiki.]
 
