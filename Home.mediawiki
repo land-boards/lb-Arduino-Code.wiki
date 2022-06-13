@@ -1,5 +1,5 @@
 Welcome to the Land Boards Arduino Code Wiki!
 
-Check out [http://land-boards.com/blwiki/index.php?title=Arduino_Code our Land Boards, LLC wiki.]
+Check out our [http://land-boards.com/blwiki/index.php?title=Main_Page#Arduino_Cards Land Boards, LLC wiki.]
 
 <a href="https://www.tindie.com/stores/land_boards/" ><img src="http://land-boards.com/blwiki/images/5/51/Tindie-mediums.png" alt="Tindie Logo"></img></a>
